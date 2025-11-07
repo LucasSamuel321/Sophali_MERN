@@ -1,0 +1,248 @@
+import { FONT_SIZES, SPACING } from "@/src/constants/ResponsiveConstants";
+import { StyleSheet } from "react-native";
+
+export const styles = StyleSheet.create({
+    container: {
+      flex: 1,
+    },
+    header: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      alignItems: 'center',
+      padding: SPACING.SM / 2,
+    },
+    title: {
+      fontSize: FONT_SIZES.XL,
+      fontWeight: '700',
+      color: '#111827',
+    },
+    addButton: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      // backgroundColor: '#1e3a8a',
+      color: '#111827',
+      paddingHorizontal: SPACING.SM,
+      paddingVertical: SPACING.SM / 2,
+      borderColor: '#111827',
+      borderWidth: 1,
+      borderRadius: 22,
+    },
+    addButtonText: {
+      color: '#111827',
+      fontSize: FONT_SIZES.SM,
+      fontWeight: '500',
+      marginLeft: SPACING.XS,
+    },
+    content: {
+      // flex: 1,
+      display: 'flex',
+      flexDirection: 'row',
+    },
+    mainContent: {
+      width: 650,
+      padding: SPACING.SM / 2,
+      marginBottom: 50,
+    },
+    category: {
+      marginBottom: SPACING.LG,
+      backgroundColor: '#fff',
+      borderRadius: 12,
+      padding: SPACING.MD,
+    },
+    categoryHeader: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      alignItems: 'center',
+    },
+    categoryTitleRow: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      flex: 1,
+    },
+    categoryTitle: {
+      fontSize: FONT_SIZES.LG,
+      fontWeight: '600',
+      color: '#111827',
+      marginLeft: SPACING.SM,
+    },
+    addItemButton: {
+      display: 'flex',
+      flexDirection: 'row',
+      backgroundColor: '#f3f4f6',
+      paddingHorizontal: SPACING.MD,
+      paddingVertical: SPACING.SM,
+      borderRadius: 6,
+    },
+    addItemButtonText: {
+      color: '#374151',
+      fontSize: FONT_SIZES.SM,
+      fontWeight: '500',
+    },
+    categoryActions: {
+      flexDirection: 'row',
+      gap: SPACING.SM,
+    },
+    itemsContainer: {
+      // marginTop: SPACING.MD,
+    },
+    menuItem: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      paddingVertical: SPACING.SM,
+      paddingHorizontal: SPACING.SM,
+      borderWidth: 2,
+      borderColor: '#f3f4f6',
+      borderRadius: 12,
+      marginBottom: SPACING.SM / 2,
+    },
+    itemReorder: {
+      marginRight: SPACING.SM,
+    },
+    itemContent: {
+      flex: 1,
+      flexDirection: 'row',
+      alignItems: 'center',
+    },
+    itemImage: {
+      width: 100,
+      height: 100,
+      borderRadius: 8,
+      marginRight: SPACING.MD,
+    },
+    itemImagePlaceholder: {
+      width: 100,
+      height: 100,
+      borderRadius: 8,
+      backgroundColor: '#f3f4f6',
+      alignItems: 'center',
+      justifyContent: 'center',
+      marginRight: SPACING.MD,
+      borderWidth: 2,
+      borderColor: '#e5e7eb',
+      borderStyle: 'dashed',
+    },
+    itemDetails: {
+      flex: 1,
+    },
+    itemName: {
+      fontSize: FONT_SIZES.MD,
+      fontWeight: '600',
+      color: '#111827',
+      marginBottom: SPACING.XS,
+    },
+    itemDescription: {
+      fontSize: FONT_SIZES.SM,
+      color: '#6b7280',
+      marginBottom: SPACING.XS,
+    },
+    itemPrice: {
+      fontSize: FONT_SIZES.MD,
+      fontWeight: '600',
+      color: '#059669',
+      marginBottom: SPACING.XS,
+    },
+    itemIcons: {
+      flexDirection: 'row',
+      gap: SPACING.SM,
+    },
+    iconContainer: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      gap: 2,
+    },
+    iconText: {
+      fontSize: FONT_SIZES.XS,
+      color: '#6b7280',
+      fontWeight: '500',
+    },
+    itemActions: {
+      flexDirection: 'row',
+      gap: SPACING.SM,
+    },
+    actionButton: {
+      padding: SPACING.XS,
+    },
+    sidebar: {
+      width: 200,
+      borderLeftWidth: 1,
+      borderLeftColor: '#e5e7eb',
+      padding: SPACING.SM,
+      marginBottom: 50
+    },
+    sidebarSection: {
+      marginBottom: SPACING.SM,
+      backgroundColor: '#fff',
+      borderRadius: 12,
+      padding: SPACING.SM,
+    },
+    sidebarHeader: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      alignItems: 'center',
+      marginBottom: SPACING.MD,
+    },
+    sidebarTitle: {
+      fontSize: FONT_SIZES.MD,
+      fontWeight: '600',
+      color: '#111827',
+    },
+    publishButton: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      justifyContent: 'center',
+      backgroundColor: '#1e3a8a',
+      paddingVertical: SPACING.MD,
+      borderRadius: 8,
+      marginBottom: SPACING.SM,
+    },
+    publishButtonText: {
+      color: '#fff',
+      fontSize: FONT_SIZES.SM,
+      fontWeight: '500',
+      marginLeft: SPACING.XS,
+    },
+    showAllText: {
+      color: '#1e3a8a',
+      fontSize: FONT_SIZES.SM,
+      textAlign: 'center',
+    },
+    uploadDescription: {
+      fontSize: FONT_SIZES.SM,
+      color: '#6b7280',
+      marginBottom: SPACING.MD,
+      lineHeight: 20,
+    },
+    uploadArea: {
+      borderWidth: 2,
+      borderColor: '#e5e7eb',
+      borderStyle: 'dashed',
+      borderRadius: 8,
+      padding: SPACING.XL,
+      alignItems: 'center',
+      marginBottom: SPACING.MD,
+    },
+    uploadText: {
+      fontSize: FONT_SIZES.SM,
+      color: '#6b7280',
+      textAlign: 'center',
+      marginTop: SPACING.SM,
+    },
+    uploadLink: {
+      color: '#1e3a8a',
+      textDecorationLine: 'underline',
+    },
+    uploadButton: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      justifyContent: 'center',
+      backgroundColor: '#1e3a8a',
+      paddingVertical: SPACING.MD,
+      borderRadius: 8,
+    },
+    uploadButtonText: {
+      color: '#fff',
+      fontSize: FONT_SIZES.SM,
+      fontWeight: '500',
+      marginLeft: SPACING.XS,
+    },
+  });
